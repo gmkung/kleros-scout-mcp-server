@@ -1,0 +1,32 @@
+{
+  "name": "kleros-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for querying Kleros address tags from Scout API",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "start:http": "node dist/http-server.js",
+    "dev": "tsc && node dist/index.js",
+    "dev:http": "tsc && node dist/http-server.js"
+  },
+  "keywords": [
+    "mcp",
+    "kleros",
+    "address-tags",
+    "blockchain",
+    "ethereum"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "axios": "^1.7.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.3.0"
+  }
+}
